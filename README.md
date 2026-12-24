@@ -53,3 +53,32 @@ I learned how to use Python modules, mathematical functions, random values, UUID
 
 ## Author
 Python Learner
+
+##__name__ and __main__
+
+-->__name__ is a special variable in Python that determines whether a script is being run directly or imported as a module into another script.
+
+* Understanding __name__
+-> Every Python script has a built-in variable called __name__.
+
+--> If the script is run directly, __name__ is set to "__main__".
+
+--> If the script is imported as a module, __name__ is set to the module name.
+
+* Using if __name__ == "__main__"
+
+-->This condition ensures that certain code runs only when the script is executed directly, not when imported.
+
+* Why Use if __name__ == "__main__"?
+-->  Prevents execution when imported
+-->  Useful for testing/debugging scripts
+-->  Makes code reusable as both a script and a module
+
+* Summary
+
+--> __name__ is "__main__" when a script is run directly.
+
+--> __name__ is the module name when the script is imported.
+
+--> if __name__ == "__main__" ensures that code runs only when executed directly.s
+
